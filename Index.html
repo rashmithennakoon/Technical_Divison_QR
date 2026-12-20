@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClimaSmart AC Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="browser-window">
+    <!-- Browser Frame -->
+    <div class="browser-chrome">
+      <div class="tab-row">
+        <div class="traffic-lights" aria-hidden="true">
+          <span class="dot-red"></span>
+          <span class="dot-yellow"></span>
+          <span class="dot-green"></span>
+        </div>
+        <div class="browser-tab">ClimaSmart AC Hub ×</div>
+      </div>
+      <div class="address-bar">
+        <span>← → ↻</span>
+        <div class="url-pill">🔒 climasmartwebsite.com</div>
+      </div>
+    </div>
+
+    <!-- Top Brand & Status Bar -->
+    <header class="app-header">
+      <div class="brand">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M3 8h13a3 3 0 1 0-3-3" stroke="#1e73be" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M3 13h17a2.5 2.5 0 1 1-2.5 2.5" stroke="#2ea38b" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M5 18h9" stroke="#1e73be" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+        <span>ClimaSmart</span>
+      </div>
+
+      <div class="status-strip">
+        <span class="status-pill">Model: <strong>CS-12INV-PRO</strong></span>
+        <span class="status-pill">Status: <strong class="status-optimal">Optimal</strong></span>
+        <span class="status-pill">Energy Level: <strong class="status-eco">Eco</strong></span>
+      </div>
+    </header>
+
+    <!-- Secondary Navigation -->
+    <nav class="subnav" aria-label="Primary">
+      <div class="breadcrumb">
+        <span>My Devices</span>
+        <span>›</span>
+        <strong>Living Room AC</strong>
+      </div>
+      <div class="nav-tabs">
+        <a class="nav-tab active" href="#">Dashboard</a>
+        <a class="nav-tab" href="#">Support</a>
+        <a class="nav-tab" href="#">Manuals</a>
+        <a class="nav-tab" href="#">History</a>
+        <a class="nav-tab" href="#">Book Service</a>
+      </div>
+    </nav>
+
+    <!-- Main Dashboard -->
+    <main class="app-main">
+      <!-- Hero + Metrics -->
+      <section class="top-grid">
+        <article class="card hero-card">
+          <div class="hero-bg-photo" aria-hidden="true"></div>
+          <div class="hero-content">
+            <div>
+              <h1>ClimaSmart AC Hub</h1>
+              <p>Compact split air conditioner unit with gentle airflow breeze, smart inverter modulation, and real-time diagnostics.</p>
+              <div class="chip-row">
+                <span class="chip">Cooling Mode</span>
+                <span class="chip">12,000 BTU</span>
+                <span class="chip">5-Star Inverter</span>
+              </div>
+            </div>
+
+            <div>
+              <div class="quick-controls-label">Quick Controls</div>
+              <div class="btn-row">
+                <a class="btn btn-light" href="#">📄 Download User Manual (PDF)</a>
+                <a class="btn btn-light" href="#">🔧 Book Annual Service</a>
+                <a class="btn btn-light" href="#">📡 Live Unit Diagnosis</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <aside class="card metrics-card">
+          <h2>Real-time unit metrics</h2>
+          <div class="metrics-split">
+            <div class="metric-box">
+              <h3>Operational Health</h3>
+              <div class="rings">
+                <div class="ring-item">
+                  <svg viewBox="0 0 72 72">
+                    <circle cx="36" cy="36" r="28" fill="none" stroke="#e2e8f0" stroke-width="6" />
+                    <circle cx="36" cy="36" r="28" fill="none" stroke="#2f9e6e" stroke-width="6"
+                      stroke-dasharray="175.9" stroke-dashoffset="3.5" stroke-linecap="round" />
+                    <text x="36" y="40" text-anchor="middle" fill="#1f2d3d" font-size="14" font-weight="700"
+                      transform="rotate(90 36 36)">98%</text>
+                  </svg>
+                  <div class="ring-label">Efficiency</div>
+                </div>
+                <div class="ring-item">
+                  <svg viewBox="0 0 72 72">
+                    <circle cx="36" cy="36" r="28" fill="none" stroke="#e2e8f0" stroke-width="6" />
+                    <circle cx="36" cy="36" r="28" fill="none" stroke="#2ea38b" stroke-width="6"
+                      stroke-dasharray="175.9" stroke-dashoffset="49.2" stroke-linecap="round" />
+                    <text x="36" y="40" text-anchor="middle" fill="#1f2d3d" font-size="14" font-weight="700"
+                      transform="rotate(90 36 36)">72%</text>
+                  </svg>
+                  <div class="ring-label">Clean</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="metric-box">
+              <h3>Energy Consumption</h3>
+              <svg class="sparkline-svg" viewBox="0 0 180 80" aria-label="Energy consumption trend">
+                <defs>
+                  <linearGradient id="ecoFill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#2ea38b" stop-opacity="0.28" />
+                    <stop offset="100%" stop-color="#2ea38b" stop-opacity="0.02" />
+                  </linearGradient>
+                </defs>
+                <path d="M4 62 L38 46 L72 54 L108 26 L142 36 L176 16 L176 76 L4 76 Z" fill="url(#ecoFill)" />
+                <path d="M4 62 L38 46 L72 54 L108 26 L142 36 L176 16" fill="none" stroke="#2ea38b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- 4-Column Bottom Panels -->
+      <section class="bottom-grid">
+        <!-- Technical Specifications -->
+        <article class="card panel">
+          <div>
+            <div class="panel-header">
+              <span class="panel-icon">⚙</span>
+              <span>Technical Specifications</span>
+            </div>
+            <ul class="spec-list">
+              <li class="spec-item">
+                <span>❄</span>
+                <div><strong>Cooling Capacity</strong><span>12,000 BTU/h (1.0 Ton)</span></div>
+              </li>
+              <li class="spec-item">
+                <span>🌀</span>
+                <div><strong>Inverter Tech</strong><span>Twin Rotary DC Inverter</span></div>
+              </li>
+              <li class="spec-item">
+                <span>★</span>
+                <div><strong>Energy Rating</strong><span>5-Star (ISEER 5.2)</span></div>
+              </li>
+              <li class="spec-item">
+                <span>🌿</span>
+                <div><strong>Refrigerant</strong><span>Eco-friendly R-32</span></div>
+              </li>
+              <li class="spec-item">
+                <span>📐</span>
+                <div><strong>Dimensions</strong><span>840 × 290 × 210 mm</span></div>
+              </li>
+              <li class="spec-item">
+                <span>⚡</span>
+                <div><strong>Power</strong><span>220-240V / 50Hz</span></div>
+              </li>
+            </ul>
+          </div>
+          <a class="btn btn-light panel-footer-btn" href="#">View Full Spec Sheet</a>
+        </article>
+
+        <!-- Service & Breakdown History -->
+        <article class="card panel">
+          <div>
+            <div class="panel-header">
+              <span class="panel-icon">🕒</span>
+              <span>Service &amp; Breakdown History</span>
+            </div>
+            <ul class="timeline">
+              <li class="timeline-item">
+                <div class="timeline-date">Oct 12, 2026</div>
+                <div class="timeline-desc">Scheduled Routine Maintenance (Completed)</div>
+              </li>
+              <li class="timeline-item">
+                <div class="timeline-date">May 18, 2026</div>
+                <div class="timeline-desc">Deep Filter Cleaning &amp; Gas Check (Completed)</div>
+              </li>
+              <li class="timeline-item">
+                <div class="timeline-date">Feb 10, 2025</div>
+                <div class="timeline-desc">Sensor Error E4 Resolved (Fixed by technician)</div>
+              </li>
+              <li class="timeline-item upcoming">
+                <div class="timeline-date">Upcoming Service</div>
+                <div class="timeline-desc">Due in 45 days (Jan 2027)</div>
+              </li>
+            </ul>
+          </div>
+          <a class="btn btn-primary panel-footer-btn" href="#">Schedule Service / Request Repair</a>
+        </article>
+
+        <!-- Replaced Parts & Warranty -->
+        <article class="card panel">
+          <div>
+            <div class="panel-header">
+              <span class="panel-icon">🛡</span>
+              <span>Replaced Parts &amp; Warranty</span>
+            </div>
+            <div class="parts-list">
+              <div class="part-row">
+                <div class="part-thumb">MESH</div>
+                <div>
+                  <strong>Air Filter Mesh</strong>
+                  <div class="part-meta">Replaced May 2026 · Genuine Part</div>
+                </div>
+              </div>
+              <div class="part-row">
+                <div class="part-thumb">PCB</div>
+                <div>
+                  <strong>Inverter Control Board / PCB</strong>
+                  <div class="part-meta">Replaced Feb 2025 · Under Warranty</div>
+                </div>
+              </div>
+              <div class="part-row">
+                <div class="part-thumb">RMT</div>
+                <div>
+                  <strong>Remote Control Unit</strong>
+                  <div class="part-meta">Replaced Nov 2024</div>
+                </div>
+              </div>
+            </div>
+            <div class="warranty-summary">
+              <div class="warranty-line">
+                <span>Compressor Warranty</span>
+                <span class="warranty-active">10 Years Active</span>
+              </div>
+              <div class="warranty-line">
+                <span>Parts Warranty</span>
+                <strong>2 Years</strong>
+              </div>
+            </div>
+          </div>
+          <a class="btn btn-light panel-footer-btn" href="#">Parts Catalog &amp; Invoices</a>
+        </article>
+
+        <!-- Operating Instructions & Videos -->
+        <article class="card panel">
+          <div>
+            <div class="panel-header">
+              <span class="panel-icon">▶</span>
+              <span>Operating Instructions &amp; Troubleshooting Videos</span>
+            </div>
+            <div class="video-label">Playable Video cards</div>
+            <div class="video-grid">
+              <a class="video-card" href="#">How to Clean Air Filters (3:20)</a>
+              <a class="video-card" href="#">Remote Control Functions Guide (5:15)</a>
+              <a class="video-card" href="#">Understanding Error Codes (4:10)</a>
+              <a class="video-card" href="#">DIY Odor &amp; Drainage Fix (2:48)</a>
+            </div>
+            <div class="quick-guides-title">Quick Guides</div>
+            <ul class="quick-guides">
+              <li>Emergency Shutdown Guide</li>
+              <li>Optimal Temperature Settings</li>
+              <li>WiFi Smart App Setup</li>
+            </ul>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
